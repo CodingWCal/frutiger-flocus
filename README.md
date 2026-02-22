@@ -61,17 +61,3 @@ npm run build
 ```
 
 `npm run build` is strict and runs lint + typecheck before production build.
-
-## Deploy (Vercel)
-
-This repo is set up for Vercel-friendly deployment:
-
-- Node engine declared in `package.json`
-- Strict build checks enabled
-- Next.js production build script ready out of the box
-
-Deploy by importing the repository into Vercel and using the default build command:
-
-```bash
-npm run build
-```

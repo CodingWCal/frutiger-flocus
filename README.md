@@ -1,4 +1,4 @@
-# 🫧 FRUTIGER FLOCUS
+# FRUTIGER FLOCUS
 
 A Frutiger Aero-inspired productivity app with a Pomodoro timer, animated visualizer, draggable media widgets, session tracking, and playful break interactions.
 
@@ -18,6 +18,20 @@ A Frutiger Aero-inspired productivity app with a Pomodoro timer, animated visual
   - Fish Tank media panel
 - Sun clock floating panel
 - Interactive bubbles, grass animations, and `TOUCH GRASS` sunflower mini-game
+
+## Screenshots
+
+### Player
+
+![FRUTIGER FLOCUS Player](public/screenshots/player-home.png)
+
+### Settings
+
+![FRUTIGER FLOCUS Settings](public/screenshots/settings.png)
+
+### Stats
+
+![FRUTIGER FLOCUS Stats](public/screenshots/stats.png)
 
 ## Tech Stack
 
@@ -61,4 +75,3 @@ Deploy by importing the repository into Vercel and using the default build comma
 ```bash
 npm run build
 ```
-

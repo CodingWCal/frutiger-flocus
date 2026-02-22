@@ -25,10 +25,6 @@ A Frutiger Aero-inspired productivity app with a Pomodoro timer, animated visual
 
 ![FRUTIGER FLOCUS Player](public/screenshots/player-home.png)
 
-### Settings
-
-![FRUTIGER FLOCUS Settings](public/screenshots/settings.png)
-
 ### Stats
 
 ![FRUTIGER FLOCUS Stats](public/screenshots/stats.png)
